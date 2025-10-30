@@ -1,0 +1,29 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Task 7 - Fetch Users</title>
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <main class="container">
+      <header>
+        <h1>Users from Public API</h1>
+        <div class="controls">
+          <button id="reloadBtn">Reload</button>
+        </div>
+      </header>
+
+      <section id="message" class="message" aria-live="polite"></section>
+
+      <section id="user-list" class="user-list" aria-live="polite"></section>
+
+      <footer class="notes">
+        <p>Data from <a href="https://jsonplaceholder.typicode.com/users" target="_blank" rel="noopener">jsonplaceholder.typicode.com/users</a></p>
+      </footer>
+    </main>
+
+    <script src="script.js" defer></script>
+  </body>
+</html>
